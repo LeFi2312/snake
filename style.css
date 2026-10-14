@@ -9,27 +9,107 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    height: 100vh;
     min-height: 1rem;
-    background: #000;
+    background-image: url(smeer.jpg);
 }
+
+
+
 
 .container{
-    background-color: white;
+    background-color: rgb(221, 221, 221);
     border-radius: 1rem;
-    box-shadow: 0px 10px 30px rgba(60, 60, 60, 0.1);
+    box-shadow: 0px 10px 30px #000;
     width: 100%;
     max-width: 600px;
+    max-height: 600px;
     overflow: hidden;
     position: relative;
-    margin-bottom: auto;
+  
 }
 
+
+.hide{
+ display: none;
+}
+
+/* menue screen */
 #start-menue{
     margin-bottom: 30px;
 }
 
-.mickey-btn{
-    background-color: white;
+.start-btn{
+    border: 2px solid #000;
+    border-radius: 110px;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.start-btn:hover{
+    background-color: rgb(189, 189, 189);
+}
+
+
+/* SCREENS */
+.screen {
+    display: none;
+    padding: 2rem;
+    text-align: center;
+}
+
+.screen.active{
+    display: block;
+}
+
+/* MICKEY SCREEN */
+
+#mickey-screen{
+ background-image: url(mickey.jpg);
+ background-size: cover;
+}
+
+#mickey-btn{
+    height: 10rem;
+    width: 20rem;
+    border: 2px solid #000;
+    border-radius: 110px;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+/*LOONEY TOONS SCREEN*/
+
+#looney-screen{
+    background-image: url(images.jpg);
+    background-size: cover;
+}
+
+#looney-btn{
+height: 10rem;
+    width: 20rem;
+    border: 2px solid #000;
+    border-radius: 110px;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+/* Oldest Cartoons */
+
+#oldest-screen{
+    background-image: url(dvd_cartoon_bg_rubberhose.png);
+    background-size: cover;
+}
+
+#oldest-btn{
+height: 10rem;
+    width: 20rem;
     border: 2px solid #000;
     border-radius: 110px;
     padding: 1rem;
