@@ -8,7 +8,9 @@ const Oldest = document.getElementById("oldest-start-btn");
 
 
 MickeyBtn.addEventListener("click", (event) => {
- console.log("hello"), mainMenue.classList.toggle('hide') });
+    console.log("newpage=ok")
+});
+
 
   
 
